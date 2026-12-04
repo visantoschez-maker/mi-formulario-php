@@ -9,8 +9,6 @@
 
 <body>
 
-
-
     <h1>Has introducido los siguientes datos en el formulario</h1>
 
     <?php
@@ -26,6 +24,16 @@
     $email = $_POST["email"];
     $sitioweb = $_POST["sitioweb"];
 
+	$usuarios = [
+    ["nombre" => "Carlos", "edad" => 20],
+    ["nombre" => "María", "edad" => 17],
+    ["nombre" => "Víctor", "edad" => 20]
+	];
+
+	foreach ($usuarios as $usuario) {
+    	echo $usuario["nombre"] . " - " . $usuario["edad"] . "<br>";
+	}
+	
     function sumar ($edad){
 	    $result = $edad + 1;
 	    return $result;
