@@ -14,3 +14,11 @@ El formulario contiene distintos tipos de campos para recoger datos como el nomb
 ## Recepción y lectura de la información en el servidor
 
 Una vez que el archivo crear.php recibe la petición, utiliza la variable especial POST de PHP para capturar cada uno de los valores escritos por el usuario y guardarlos en variables locales. Finalmente, el código imprime una frase confirmando los datos recibidos y recorre la lista de idiomas seleccionados mediante un bucle para mostrarlos uno por uno en pantalla.
+
+ ## Cracion de la función Mayor de edad
+
+ Hemos creado una función que se encarga de comprobar el valor introducido en $edad y comprueba si el numero es mayor o menor a 18. Si es mayor a 18 se imprime el mensaje eres mayor de edad y si no se imprime el mensaje eres  menor de edad.
+
+## Cracion de la función de la edad que tendrás el año que viene
+
+ En este caso hemos hecho una función que sume uno a la edad introducida. De esta manera la función nos daría como resultado un mensaje de la edad que tendrás el año que viene.
