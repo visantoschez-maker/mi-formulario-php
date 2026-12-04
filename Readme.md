@@ -22,3 +22,6 @@ Una vez que el archivo crear.php recibe la petición, utiliza la variable especi
 ## Cracion de la función de la edad que tendrás el año que viene
 
  En este caso hemos hecho una función que sume uno a la edad introducida. De esta manera la función nos daría como resultado un mensaje de la edad que tendrás el año que viene.
+
+## Creación de un array multidimensional
+Hemos creado un array multidimensional $usuarios para guardar los datos de tres usuarios, donde cada uno tiene un nombre y una edad. Para acceder a cada usuario utilizamos un array asociativo con las claves "nombre" y "edad". Después, mediante un bucle foreach, recorremos el array principal y mostramos los datos de cada usuario utilizando sus respectivas claves. De esta forma, podemos almacenar y mostrar información de varios usuarios de manera ordenada sin tener que crear una variable independiente para cada uno.
