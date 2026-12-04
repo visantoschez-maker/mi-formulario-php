@@ -1,4 +1,4 @@
-# Funcionamiento de la práctica con formularios e include en PHP
+# Laboratorio practica grupal de PHP
 ### Víctor Santos, David García, Albar Astilleros - 2ºAsir
 
 Este proyecto combina el uso de archivos reutilizables con el procesamiento de formularios web utilizando PHP dentro de un entorno con Docker. El objetivo es mostrar cómo un usuario puede introducir información en una página y cómo el servidor recoge y muestra esos datos en una pantalla diferente.
